@@ -7,3 +7,11 @@
 
 ## The idea
 This document is meant to define the nessesary interfaces that each team will implement. While the internal details are left for the teams, all members must be aware of the public APIs and know how they behave, in order to build a interconnected architecture of components.
+
+# UavNav
+Communicates with the plane's onboard computer. All things connnected with the plane's navigation system. A wrapper around PyMavlink, which also takes care of respecting UAV Challenge flight rules and lets other system components access the plane's data.
+
+**Write a SITL-only version for now.**
+
+
+**`Fields`**
