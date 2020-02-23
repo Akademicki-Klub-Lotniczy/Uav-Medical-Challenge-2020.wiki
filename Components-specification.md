@@ -16,6 +16,8 @@ Communicates with the plane's onboard computer. All things connnected with the p
 
 ### **`Fields`**
 
+`armed`: *boolean*
+
 `lat`: *float*
 
 `lon`: *float*
@@ -25,3 +27,13 @@ Communicates with the plane's onboard computer. All things connnected with the p
 `route`: *to be determined*
 
 `current_route_point`: *int*
+
+### **`Methods`**
+
+`takeoff()`
+
+Arms the plane and takes off.
+
+`fly_to_point(lat, lon, alt)`
+
+Used for manual controls. After the target point is reached, the plane will circle around it.
