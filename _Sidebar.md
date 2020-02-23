@@ -5,4 +5,10 @@
     * [Rover module](Rovel-module)
     * [Coms module](Coms-module)
     * [GCS](GCS)
-    
+
+* Sitl
+
+* Tests
+    * How to pytest
+    * Running selected tests
+    * CI
