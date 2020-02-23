@@ -1,3 +1,3 @@
 * Components
-    * Nav
+    * [Nav](Nav-module)
     * ML
