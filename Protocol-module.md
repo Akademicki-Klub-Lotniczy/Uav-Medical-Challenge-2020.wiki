@@ -39,4 +39,4 @@ Create a telemetry packet.
 
 `decode(packet)`
 
-Parse the order received through UavComs (described below) and return the parsed data.
+Parse the order received through [UavComs](Coms-module) and return the parsed data.
