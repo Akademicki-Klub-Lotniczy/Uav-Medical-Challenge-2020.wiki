@@ -1,4 +1,4 @@
-# Why do we need a separate specification as a wiki page
+## Why do we need a separate specification as a wiki page
 
 * Because it's easier to read on a phone
 * Because it's not worth it to setup the whole doc-generation stuff just for this specification
