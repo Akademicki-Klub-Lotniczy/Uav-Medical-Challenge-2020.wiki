@@ -6,9 +6,9 @@
     * [Coms module](Coms-module)
     * [GCS](GCS)
 
-* SITL
+* [SITL](SITL)
 
-* Tests
-    * How to pytest
-    * Running selected tests
-    * CI
+* [Tests](Tests)
+    * [How to pytest](How-to-pytest)
+    * [Running selected tests](Running-selected-tests)
+    * [CI](CI)
