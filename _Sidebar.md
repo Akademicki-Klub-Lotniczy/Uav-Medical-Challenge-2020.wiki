@@ -1,4 +1,4 @@
-* Components
+* [Components](Components-specification)
     * [Nav module](Nav-module)
     * [ML module](ML-module)
     * [Protocol module](Protocol-module)
