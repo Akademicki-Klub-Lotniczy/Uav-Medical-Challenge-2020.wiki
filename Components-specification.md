@@ -3,3 +3,7 @@
 * Because it's easier to read on a phone
 * Because it's not worth it to setup the whole doc-generation stuff just for this specification
 * To keep the thing safe from git-related fuckups
+
+
+## The idea
+This document is meant to define the nessesary interfaces that each team will implement. While the internal details are left for the teams, all members must be aware of the public APIs and know how they behave, in order to build a interconnected architecture of components.
