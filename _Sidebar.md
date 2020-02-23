@@ -6,7 +6,7 @@
     * [Coms module](Coms-module)
     * [GCS](GCS)
 
-* Sitl
+* SITL
 
 * Tests
     * How to pytest
