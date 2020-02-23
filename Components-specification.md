@@ -30,6 +30,8 @@ Communicates with the plane's onboard computer. All things connnected with the p
 
 ### **`Methods`**
 
+#
+
 `takeoff()`
 
 Arms the plane and takes off.
