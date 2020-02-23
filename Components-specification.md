@@ -41,3 +41,33 @@ Arms the plane and takes off.
 `fly_to_point(lat, lon, alt)`
 
 Used for manual controls. After the target point is reached, the plane will circle around it.
+
+#
+
+`hold()`
+
+Holds the plane in place until continue_flight() is called. The rules expect the plane to be able to hold in place when ordered. During hold, the plane shall circle around its current position.
+
+#
+
+`continue_flight()`
+
+Continues the flight from the hold() state.
+
+#
+
+`land(lat, lon)`
+
+Lands the plane at the given coordinates.
+
+#
+
+`set_flight_route(route)`
+
+Sets the route for the plane to follow. Route is defined as a set of points `(lon, lat, height=some_sane_default)`. The plane starts to follow the route immediately after this function call. After the last route point is reached, plane starts to circle around it.
+
+
+
+
+
+
