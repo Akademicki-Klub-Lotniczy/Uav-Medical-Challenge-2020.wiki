@@ -26,5 +26,15 @@ current_lon: float
 
 
 
-### **`Methods`**
-### **`Fields`**
+### **`Functions`**
+
+`encode(data)`
+
+Create a telemetry packet.
+
+
+#
+
+`decode(packet)`
+
+Parse the order received through UavComs (described below) and return the parsed data.
