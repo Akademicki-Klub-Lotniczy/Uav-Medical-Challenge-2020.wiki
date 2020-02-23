@@ -14,5 +14,8 @@ The module-related documents are meant to define the nessesary interfaces that e
 Your code might be spaghetti, but the outside interface **must be** a pleasure to work with
 
 ### UAV Medical Rescue rules compliancy
-Each module must respect the subset of the competition rules defined within the domain of the problem it is solving.
+Each module must respect the subset of the competition rules restricting its domain.
 
+Writing a navigation-related module? **Care about the flight-related rules**
+
+Writing an image-recognition module? **Care about the shed-location-related rules**
