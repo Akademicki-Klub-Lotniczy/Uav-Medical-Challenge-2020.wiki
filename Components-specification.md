@@ -8,5 +8,9 @@
 ## The idea
 The module-related documents are meant to define the nessesary interfaces that each team will implement. While the internal details are left for the teams, all members must be aware of the public APIs and know how they behave, in order to build a interconnected architecture of components.
 
+# When you're writing a module, think about:
+
+### A clean API
+Your code might be spaghetti, but the outside interface **must be** a pleasure to work with
 
 
