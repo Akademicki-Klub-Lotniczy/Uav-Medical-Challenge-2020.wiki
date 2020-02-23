@@ -15,6 +15,14 @@ action_lon: float
 ```
 
 ### **`Protocol frame - telemetry data`**
+All planes shall regularly send their telemetry data to the ground station. Once again, pre-alpha telemetry packet concept, also using struct.
+
+```
+vehicle_id: char
+action_id: char
+current_lat: float
+current_lon: float
+```
 
 
 
