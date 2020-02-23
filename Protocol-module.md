@@ -28,6 +28,8 @@ current_lon: float
 
 ### **`Functions`**
 
+#
+
 `encode(data)`
 
 Create a telemetry packet.
