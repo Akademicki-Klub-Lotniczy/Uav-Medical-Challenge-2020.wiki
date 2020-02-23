@@ -13,4 +13,6 @@ The module-related documents are meant to define the nessesary interfaces that e
 ### A clean API
 Your code might be spaghetti, but the outside interface **must be** a pleasure to work with
 
+### UAV Medical Rescue rules compliancy
+Each module must respect the subset of the competition rules defined within the domain of your module
 
