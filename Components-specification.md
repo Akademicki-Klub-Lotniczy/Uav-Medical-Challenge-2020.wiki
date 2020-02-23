@@ -15,3 +15,9 @@ Communicates with the plane's onboard computer. All things connnected with the p
 
 
 ### **`Fields`**
+
+`lat`: *float*
+`lon`: *float*
+`altitude`: *float*
+`route`: *to be determined*
+`current_route_point`: *int*
